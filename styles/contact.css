@@ -201,3 +201,183 @@ footer {
     color: rgb(84, 34, 0);
     font-size: 14px;
 }
+
+/* Responsive Design */
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 1024px) {
+
+    .infos_form {
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .infos {
+        width: 40%;
+        font-size: 22px;
+    }
+
+    .form {
+        width: 50%;
+    }
+
+    .form input,
+    .form textarea {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .form a {
+        margin: 20px auto;
+    }
+
+}
+
+/* Mobile */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    /* Navigation */
+
+    .nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .links a {
+        font-size: 16px;
+    }
+
+    .wtsp {
+        width: 190px;
+    }
+
+    /* Titles */
+
+    .titles {
+        font-size: 17px;
+        padding: 10px;
+    }
+
+    .titles p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    /* Contact Information + Form */
+
+    .infos_form {
+        flex-direction: column;
+        height: auto;
+        gap: 30px;
+        padding: 20px 10px;
+    }
+
+    .infos {
+        width: 100%;
+        max-width: 400px;
+        font-size: 20px;
+        padding: 20px 10px;
+    }
+
+    .form {
+        width: 100%;
+        max-width: 450px;
+        padding: 20px 15px;
+    }
+
+    .form input,
+    .form textarea {
+        width: 100%;
+        max-width: 100%;
+        font-size: 16px;
+    }
+
+    .form a {
+        width: 200px;
+        max-width: 100%;
+        margin: 20px auto;
+    }
+
+    /* Footer */
+
+    footer {
+        padding: 25px 15px 15px;
+    }
+
+    .foot {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .foot_brand,
+    .foot_links,
+    .follow,
+    .foot_contact {
+        width: 100%;
+    }
+
+    .foot_bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+}
+
+/* Small Phones */
+
+@media screen and (max-width: 480px) {
+
+    .logo h1 {
+        font-size: 25px;
+    }
+
+    .links {
+        gap: 12px;
+    }
+
+    .links a {
+        font-size: 14px;
+    }
+
+    .titles h1 {
+        font-size: 27px;
+    }
+
+    .infos {
+        font-size: 18px;
+    }
+
+    .form h2 {
+        font-size: 22px;
+    }
+
+    .form input {
+        height: 35px;
+    }
+
+    .foot_bottom {
+        font-size: 12px;
+    }
+
+}
