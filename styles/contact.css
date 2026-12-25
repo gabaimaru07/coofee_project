@@ -127,3 +127,77 @@ body {
     color: rgb(60, 32, 13);
     transition: 0.4s;
 }
+footer {
+    background-color: #E9DFD0;
+    padding: 35px 30px 15px;
+    border-top: 2px solid rgb(217, 87, 0);
+    border-radius: 8px;
+}
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-direction: row;
+    gap: 30px;
+    padding-bottom: 30px;
+}
+
+.foot_brand {
+    width: 250px;
+}
+
+.foot_brand h1 {
+    color: rgb(84, 34, 0);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 28px;
+}
+
+.foot_brand p {
+    color: rgb(90, 43, 11);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.foot_links,
+.follow,
+.foot_contact {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.foot h3 {
+    color: rgb(84, 34, 0);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.foot a {
+    color: rgb(90, 43, 11);
+    font-family: 'Gill Sans', sans-serif;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.foot a:hover {
+    color: rgb(217, 87, 0);
+    transform: translateX(5px);
+}
+
+.foot_contact p {
+    color: rgb(90, 43, 11);
+    font-size: 15px;
+}
+
+.foot_bottom {
+    border-top: 1px solid rgba(84, 34, 0, 0.3);
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(84, 34, 0);
+    font-size: 14px;
+}
