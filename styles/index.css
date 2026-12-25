@@ -20,13 +20,14 @@ body {
 .links a {
     color: rgb(84, 34, 0);
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: 17.5px;
+    font-size: 19px;
     text-decoration: none;
     font-weight: 300;
 }
 .links a:hover {
     font-weight: 400;
-    font-size: 17px;
+    color: rgb(221, 91, 5);
+    font-size: 20.5px;
     transition: 0.4s;
 }
 .wtsp {

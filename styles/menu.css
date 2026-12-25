@@ -19,13 +19,14 @@ body {
 .links a {
     color: rgb(84, 34, 0);
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: 17.5px;
+    font-size: 19px;
     text-decoration: none;
     font-weight: 300;
 }
 .links a:hover {
     font-weight: 400;
-    font-size: 17px;
+    color: rgb(221, 91, 5);
+    font-size: 20.5px;
     transition: 0.4s;
 }
 .wtsp {
@@ -45,4 +46,334 @@ body {
 }
 .wtsp a:hover {
     font-weight: bold;
+}
+.textes {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-transform: capitalize;
+}
+.textes h1 {
+    color: rgb(84, 34, 0);
+}
+.textes h1 b {
+    color: rgb(199, 84, 7);
+    text-transform: capitalize;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.card {
+    border: 2px solid rgb(84, 34, 0);
+    border-radius: 20px;
+    box-shadow: 5px 7px 9px black;
+    width: 380px;
+    height: 540px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px 20px;
+}
+.card img {
+    width: auto;
+    height: 250px;
+    box-shadow: 1px 3px 4px black;
+    border-radius: 8px;
+    border: 1px solid rgb(199, 84, 7);
+}
+.card h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(84, 34, 0);
+}
+.card p {
+    text-transform: capitalize;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+.card strong {
+    color: rgb(65, 35, 16);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 23px;
+    font-weight: 400;
+}
+.card a {
+    color: rgb(47, 18, 0);
+    border: 1px solid rgb(84, 34, 0);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 5px;
+    width: 250px;
+    height: 40px;
+    text-decoration: none;
+    font-size: 19.5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card a:hover {
+    color: white;
+    background-color: rgb(47, 18, 0);
+    border: 1px solid white;
+    border-radius: 2px;
+    font-size: 20px;
+    transition: 0.5s;
+}
+footer {
+    background-color: #E9DFD0;
+    padding: 35px 30px 15px;
+    border-top: 2px solid rgb(217, 87, 0);
+    border-radius: 8px;
+}
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-direction: row;
+    gap: 30px;
+    padding-bottom: 30px;
+}
+
+.foot_brand {
+    width: 250px;
+}
+
+.foot_brand h1 {
+    color: rgb(84, 34, 0);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 28px;
+}
+
+.foot_brand p {
+    color: rgb(90, 43, 11);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.foot_links,
+.follow,
+.foot_contact {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.foot h3 {
+    color: rgb(84, 34, 0);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.foot a {
+    color: rgb(90, 43, 11);
+    font-family: 'Gill Sans', sans-serif;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.foot a:hover {
+    color: rgb(217, 87, 0);
+    transform: translateX(5px);
+}
+
+.foot_contact p {
+    color: rgb(90, 43, 11);
+    font-size: 15px;
+}
+
+.foot_bottom {
+    border-top: 1px solid rgba(84, 34, 0, 0.3);
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(84, 34, 0);
+    font-size: 14px;
+}
+@media screen and (max-width: 1024px) {
+
+    .hero {
+        gap: 60px;
+        font-size: 19px;
+    }
+
+    .as {
+        gap: 50px;
+    }
+
+    .cards {
+        gap: 20px;
+    }
+
+    .card {
+        width: 30%;
+    }
+
+    .card img {
+        max-width: 100%;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    /* Navigation */
+
+    .nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .links a {
+        font-size: 15px;
+    }
+
+    /* Hero */
+
+    .hero {
+        flex-direction: column;
+        gap: 30px;
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .hero_texts {
+        width: 100%;
+    }
+
+    .btns {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .btns a {
+        max-width: 200px;
+    }
+
+    .img img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Selection */
+
+    .t p {
+        font-size: 15px;
+    }
+
+    .cards {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .card {
+        width: 85%;
+        max-width: 350px;
+        height: auto;
+    }
+
+    .card img {
+        max-width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    /* About Section */
+
+    .as {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+        font-size: 17px;
+    }
+
+    .as img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    #p br {
+        display: none;
+    }
+
+    /* Footer */
+
+    .foot {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .foot_brand,
+    .foot_links,
+    .follow,
+    .foot_contact {
+        width: 100%;
+    }
+
+    .foot_bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 5px;
+    }
+
+}
+
+
+/* Small Mobile Devices */
+@media screen and (max-width: 480px) {
+
+    .logo h1 {
+        font-size: 25px;
+    }
+
+    .links {
+        gap: 12px;
+    }
+
+    .links a {
+        font-size: 14px;
+    }
+
+    .wtsp {
+        max-width: 190px;
+        box-sizing: border-box;
+    }
+
+    .hero_texts h2 {
+        font-size: 24px;
+    }
+
+    .btns a {
+        width: 150px;
+        font-size: 14px;
+    }
+
+    .card {
+        width: 80%;
+    }
+
+    .foot {
+        flex-direction: column;
+    }
+
 }

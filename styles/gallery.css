@@ -19,13 +19,14 @@ body {
 .links a {
     color: rgb(84, 34, 0);
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: 17.5px;
+    font-size: 19px;
     text-decoration: none;
     font-weight: 300;
 }
 .links a:hover {
     font-weight: 400;
-    font-size: 17px;
+    color: rgb(221, 91, 5);
+    font-size: 20.5px;
     transition: 0.4s;
 }
 .wtsp {
@@ -45,4 +46,154 @@ body {
 }
 .wtsp a:hover {
     font-weight: bold;
+}
+.lfoq {
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+    font-size: 21px;
+    font-weight: 200;
+}
+.lfoq h1 {
+    color: rgb(84, 34, 0);
+    text-decoration: dashed;
+}
+.lfoq p {
+    color: rgb(221, 91, 5);
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: capitalize;
+}
+.lfoq p b  {
+    color: rgb(84, 34, 0);
+}
+.imgs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: center;
+    gap: 20px;
+}
+.imgs img {
+    width: auto;
+    height: 460px;
+    border: 1px solid rgb(84, 34, 0);
+    border-radius: 5px;
+    box-shadow: 3px 5px 7px black;
+}
+.lteht {
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 200;
+    font-size: 20px;
+}
+.lteht h1 {
+    color: rgb(160, 81, 29);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.lteht p {
+    text-transform: capitalize;
+    font-size: 19.5px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.lteht p b {
+    color: rgb(160, 81, 29);
+}
+.lteht a {
+    color: rgb(84, 34, 0);
+    border: 2px solid rgb(84, 34, 0);
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    margin-left: 750px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+   flex-direction: row;
+    width: 200px;
+    height: 30px;
+    padding: 10px;
+    font-size: 19px;
+    text-decoration: none;
+}
+.lteht a:hover {
+    background-color: rgb(84, 34, 0);
+    color: white;
+    border-radius: 2px;
+    transition: 0.4s;
+    box-shadow: 3px 4px 5px rgb(84, 34, 0);
+}
+
+footer {
+    background-color: #E9DFD0;
+    padding: 35px 30px 15px;
+    border-top: 2px solid rgb(217, 87, 0);
+    border-radius: 8px;
+}
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-direction: row;
+    gap: 30px;
+    padding-bottom: 30px;
+}
+
+.foot_brand {
+    width: 250px;
+}
+
+.foot_brand h1 {
+    color: rgb(84, 34, 0);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 28px;
+}
+
+.foot_brand p {
+    color: rgb(90, 43, 11);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.foot_links,
+.follow,
+.foot_contact {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.foot h3 {
+    color: rgb(84, 34, 0);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.foot a {
+    color: rgb(90, 43, 11);
+    font-family: 'Gill Sans', sans-serif;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.foot a:hover {
+    color: rgb(217, 87, 0);
+    transform: translateX(5px);
+}
+
+.foot_contact p {
+    color: rgb(90, 43, 11);
+    font-size: 15px;
+}
+
+.foot_bottom {
+    border-top: 1px solid rgba(84, 34, 0, 0.3);
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(84, 34, 0);
+    font-size: 14px;
 }
