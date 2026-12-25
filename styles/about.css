@@ -1,17 +1,8 @@
-
-/* ==============================
-   GENERAL
-============================== */
-
 body {
     background-color: #F5F0E8;
     padding: 15px;
+   flex-wrap: wrap;
 }
-
-/* ==============================
-   NAVBAR
-============================== */
-
 .nav {
     display: flex;
     justify-content: space-between;
