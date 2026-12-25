@@ -1,21 +1,33 @@
+
+/* ==============================
+   GENERAL
+============================== */
+
 body {
     background-color: #F5F0E8;
     padding: 15px;
 }
+
+/* ==============================
+   NAVBAR
+============================== */
+
 .nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-direction: row;
-
 }
+
 .logo h1 {
     color: rgb(84, 34, 0);
 }
+
 .links {
     display: flex;
     gap: 20px;
 }
+
 .links a {
     color: rgb(84, 34, 0);
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
@@ -23,12 +35,14 @@ body {
     text-decoration: none;
     font-weight: 300;
 }
+
 .links a:hover {
     font-weight: 400;
     color: rgb(221, 91, 5);
     font-size: 20.5px;
     transition: 0.4s;
 }
+
 .wtsp {
     border: 1.75px solid rgb(84, 34, 0);
     padding: 10px;
@@ -39,14 +53,20 @@ body {
     justify-content: center;
     align-items: center;
 }
+
 .wtsp a {
     color: rgb(84, 34, 0);
     font-size: 18px;
     text-decoration: none;
 }
+
 .wtsp a:hover {
     font-weight: bold;
 }
+
+/* ==============================
+   CARD 1
+============================== */
 
 .card1 {
     display: flex;
@@ -55,6 +75,7 @@ body {
     flex-direction: row;
     gap: 50px;
 }
+
 .card1 img {
     width: auto;
     height: 400px;
@@ -63,21 +84,11 @@ body {
     box-shadow: 5px 8px 10px black;
     border-radius: 5px;
 }
-.ct h2 {
-    color: rgb(183, 73, 0);
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    font-size: 30px;
-    text-align: center;
-}
-.ct p {
-    text-transform: capitalize;
-    font-size: 19px;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    color: rgb(84, 34, 0);
-}
-.ct p b {
-    color: rgb(183, 73, 0);
-}
+
+/* ==============================
+   CARD 2
+============================== */
+
 .card2 {
     display: flex;
     justify-content: space-between;
@@ -85,6 +96,7 @@ body {
     flex-direction: row;
     gap: 50px;
 }
+
 .card2 img {
     width: auto;
     height: 400px;
@@ -93,21 +105,33 @@ body {
     box-shadow: 5px 8px 10px black;
     border-radius: 5px;
 }
+
+/* ==============================
+   CARD TEXT
+============================== */
+
 .ct h2 {
     color: rgb(183, 73, 0);
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 30px;
     text-align: center;
 }
+
 .ct p {
     text-transform: capitalize;
     font-size: 19px;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     color: rgb(84, 34, 0);
 }
+
 .ct p b {
     color: rgb(183, 73, 0);
 }
+
+/* ==============================
+   FOOTER
+============================== */
+
 footer {
     background-color: #E9DFD0;
     padding: 35px 30px 15px;
@@ -182,195 +206,11 @@ footer {
     color: rgb(84, 34, 0);
     font-size: 14px;
 }
-@media screen and (max-width: 1024px) {
-
-    .hero {
-        gap: 60px;
-        font-size: 19px;
-    }
-
-    .as {
-        gap: 50px;
-    }
-
-    .cards {
-        gap: 20px;
-    }
-
-    .card {
-        width: 30%;
-    }
-
-    .card img {
-        max-width: 100%;
-    }
-
-}
-
-@media screen and (max-width: 768px) {
-
-    body {
-        padding: 10px;
-    }
-
-    /* Navigation */
-
-    .nav {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .links {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
-
-    .links a {
-        font-size: 15px;
-    }
-
-    /* Hero */
-
-    .hero {
-        flex-direction: column;
-        gap: 30px;
-        font-size: 18px;
-        text-align: center;
-    }
-
-    .hero_texts {
-        width: 100%;
-    }
-
-    .btns {
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-
-    .btns a {
-        max-width: 200px;
-    }
-
-    .img img {
-        max-width: 100%;
-        height: auto;
-    }
-
-    /* Selection */
-
-    .t p {
-        font-size: 15px;
-    }
-
-    .cards {
-        flex-direction: column;
-        gap: 30px;
-    }
-
-    .card {
-        width: 85%;
-        max-width: 350px;
-        height: auto;
-    }
-
-    .card img {
-        max-width: 100%;
-        height: 180px;
-        object-fit: cover;
-    }
-
-    /* About Section */
-
-    .as {
-        flex-direction: column;
-        gap: 25px;
-        text-align: center;
-        font-size: 17px;
-    }
-
-    .as img {
-        max-width: 100%;
-        height: auto;
-    }
-
-    #p br {
-        display: none;
-    }
-
-    /* Footer */
-
-    .foot {
-        flex-wrap: wrap;
-        gap: 30px;
-    }
-
-    .foot_brand,
-    .foot_links,
-    .follow,
-    .foot_contact {
-        width: 100%;
-    }
-
-    .foot_bottom {
-        flex-direction: column;
-        text-align: center;
-        gap: 5px;
-    }
-
-}
 
 
-/* Small Mobile Devices */
-@media screen and (max-width: 480px) {
-
-    .logo h1 {
-        font-size: 25px;
-    }
-
-    .links {
-        gap: 12px;
-    }
-
-    .links a {
-        font-size: 14px;
-    }
-
-    .wtsp {
-        max-width: 190px;
-        box-sizing: border-box;
-    }
-
-    .hero_texts h2 {
-        font-size: 24px;
-    }
-
-    .btns a {
-        width: 150px;
-        font-size: 14px;
-    }
-
-    .card {
-        width: 80%;
-    }
-
-    .foot {
-        flex-direction: column;
-    }
-
-}
-
-/* Global Responsive Fixes */
-
-* {
-    box-sizing: border-box;
-}
-
-img {
-    max-width: 100%;
-}
-
-/* Tablets */
+/* ==============================
+   TABLET - 1024px
+============================== */
 
 @media screen and (max-width: 1024px) {
 
@@ -382,9 +222,9 @@ img {
 
     .card1 img,
     .card2 img {
-        margin: 0;
         width: 45%;
         height: 350px;
+        margin: 0;
         object-fit: cover;
     }
 
@@ -394,7 +234,10 @@ img {
 
 }
 
-/* Mobile Devices */
+
+/* ==============================
+   MOBILE - 768px
+============================== */
 
 @media screen and (max-width: 768px) {
 
@@ -402,7 +245,7 @@ img {
         padding: 10px;
     }
 
-    /* Navigation */
+    /* Navbar */
 
     .nav {
         flex-direction: column;
@@ -416,7 +259,7 @@ img {
     }
 
     .links a {
-        font-size: 16px;
+        font-size: 15px;
     }
 
     .wtsp {
@@ -481,7 +324,10 @@ img {
 
 }
 
-/* Small Phones */
+
+/* ==============================
+   SMALL PHONES - 480px
+============================== */
 
 @media screen and (max-width: 480px) {
 
@@ -497,6 +343,11 @@ img {
         font-size: 14px;
     }
 
+    .wtsp {
+        width: 100%;
+        max-width: 190px;
+    }
+
     .card1 img,
     .card2 img {
         height: 230px;
@@ -510,9 +361,8 @@ img {
         font-size: 15px;
     }
 
-    .wtsp {
-        width: 100%;
-        max-width: 190px;
+    .foot {
+        flex-direction: column;
     }
 
 }
